@@ -1,0 +1,46 @@
+{
+  "source": "tools/players/build.py",
+  "animations": "animations.glb",
+  "players": {
+    "near1": {
+      "name": "Piet",
+      "from": "Fogline player_man",
+      "kit": "blue",
+      "model": "pb_player_man.glb",
+      "lod": "pb_player_man.lod.glb",
+      "height": 1.763,
+      "hipScale": 1.0266981123040892,
+      "skin": "#e4af8e"
+    },
+    "far1": {
+      "name": "Ysolt",
+      "from": "Fogline survivor_tanner",
+      "kit": "red",
+      "model": "pb_survivor_tanner.glb",
+      "lod": "pb_survivor_tanner.lod.glb",
+      "height": 1.506,
+      "hipScale": 0.8680615895131334,
+      "skin": "#693b2b"
+    },
+    "near2": {
+      "name": "Joan",
+      "from": "Fogline player_woman",
+      "kit": "green",
+      "model": "pb_player_woman.glb",
+      "lod": "pb_player_woman.lod.glb",
+      "height": 1.534,
+      "hipScale": 0.8741407949903472,
+      "skin": "#ce9f83"
+    },
+    "far2": {
+      "name": "Garrow",
+      "from": "Fogline survivor_smith",
+      "kit": "orange",
+      "model": "pb_survivor_smith.glb",
+      "lod": "pb_survivor_smith.lod.glb",
+      "height": 1.944,
+      "hipScale": 1.143935904799993,
+      "skin": "#67402c"
+    }
+  }
+}
