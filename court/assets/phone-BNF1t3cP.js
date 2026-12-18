@@ -9,7 +9,7 @@ import{_ as e,c as t,d as n,f as r,h as i,i as a,l as o,n as s,p as c,r as l,t a
         <div class="pp-keys">${[`1`,`2`,`3`,`4`,`5`,`6`,`7`,`8`,`9`,`del`,`0`,`ok`].map(e=>`<button class="pp-btn pp-alt pp-key" data-k="${e}">${e===`del`?`Delete`:e===`ok`?`OK`:e}</button>`).join(``)}</div>${q}`),K(`.pp-key`,e=>{let t=e.currentTarget.dataset.k;t===`ok`?R.length===4&&Z(`permission`):(R=h(R,t),Q())});break;case`permission`:G(`<h1 class="pp-title">${R.length===4?`Room ${R}`:`Ready to play`}</h1>${we()}${q}${e}
         <button class="pp-btn pp-start">Start</button>
         <div class="pp-small">Then tap Allow so the game can feel the phone move.</div>`),Te(Q),K(`.pp-start`,()=>void Oe());break;case`ready`:case`game`:{let t=B?.status();G(`<button class="pp-btn pp-drop">Drop ball (serve)</button>
-        <div class="pp-small pp-droptip">Your serve: tap Drop, then hit the ball as it bounces up.</div>
+        <div class="pp-small pp-droptip">Tap Drop, wait for the bounce, then swing your phone.</div>
         <div class="pp-player">${Ee()}</div>
         <div class="pp-big pp-lat">${t?.connected?Math.round((t.rttMs||0)/2)+` ms`:`...`}</div>
         <div class="pp-small pp-hz">Sensor: ${Math.round(V.rate.hz)} Hz</div>
