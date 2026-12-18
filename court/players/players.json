@@ -3,14 +3,13 @@
   "animations": "animations.glb",
   "players": {
     "near1": {
-      "name": "Piet",
-      "from": "Fogline player_man",
-      "kit": "blue",
-      "model": "pb_player_man.glb",
-      "lod": "pb_player_man.lod.glb",
-      "height": 1.763,
-      "hipScale": 1.0266981123040892,
-      "skin": "#e4af8e"
+      "name": "Kai",
+      "kit": "lagoon",
+      "model": "pb_club.glb",
+      "lod": "pb_club.lod.glb",
+      "height": 1.866,
+      "hipScale": 1.0987807724363696,
+      "skin": "#d0a78c"
     },
     "far1": {
       "name": "Ysolt",

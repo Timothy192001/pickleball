@@ -1,6 +1,8 @@
 # Players
 
-Tim's own characters from Fogline (bodies, skin and hair settings in fogline/recipes/blight/), built with Tim's
+Kai is an original Character Forge athlete. Rebuild him with python3 tools/players/athlete.py <path to a character-forge checkout> after the base roster. His MakeHuman body, fitted court shorts, jersey and footwear use the CC0 sources listed below.
+
+The other players are Tim's own characters from Fogline (bodies, skin and hair settings in fogline/recipes/blight/), built with Tim's
 Character Forge and dressed in pickleball kit by tools/players/build.py. Rebuild with:
 
     python3 tools/players/build.py <path to a character-forge checkout>
